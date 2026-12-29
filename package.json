@@ -1,0 +1,25 @@
+{
+  "name": "reddit-posts-search-comments",
+  "version": "1.0.0",
+  "description": "Read Reddit posts and comments for AI agents: full nested comment trees (parent_id, depth), date-range search with min_score/min_comments filters, each post's top comments in the same search call, subreddit feeds, user posts with opt-in sentiment, intent and brand tags or RAG-ready chunks, archive history to 2008, plus buying-intent scoring and...",
+  "license": "MIT",
+  "homepage": "https://mcpize.com/mcp/reddit-posts-search-comments",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benthepythondev00/reddit-posts-search-comments.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "mcpize",
+    "claude-code",
+    "cursor",
+    "vscode",
+    "chatgpt",
+    "ai-agents",
+    "streamable-http",
+    "reddit",
+    "reddit-comments"
+  ]
+}

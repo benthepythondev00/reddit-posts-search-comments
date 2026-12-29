@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "mcpize-api-key",
+      "description": "MCPize API key for Reddit MCP: Posts, Search, Reddit Comments & History",
+      "password": true
+    }
+  ],
+  "servers": {
+    "reddit-posts-search-comments": {
+      "type": "http",
+      "url": "https://reddit-posts-search-comments.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:mcpize-api-key}"
+      }
+    }
+  }
+}

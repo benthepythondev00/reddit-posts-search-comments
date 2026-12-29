@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "reddit-posts-search-comments": {
+      "url": "https://reddit-posts-search-comments.mcpize.run/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_MCPIZE_API_KEY"
+      }
+    }
+  }
+}

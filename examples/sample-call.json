@@ -1,0 +1,8 @@
+{
+  "server": "reddit-posts-search-comments",
+  "endpoint": "https://reddit-posts-search-comments.mcpize.run/mcp",
+  "tool": "get_domain_mentions",
+  "arguments": null,
+  "captured_at": null,
+  "source": "MCPize listing long description (https://mcpize.com/mcp/reddit-posts-search-comments), read 2026-12-29"
+}
